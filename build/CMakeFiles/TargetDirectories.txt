@@ -1,0 +1,3 @@
+/home/peter/x/y/snake_sdl2_full/build/CMakeFiles/snake.dir
+/home/peter/x/y/snake_sdl2_full/build/CMakeFiles/edit_cache.dir
+/home/peter/x/y/snake_sdl2_full/build/CMakeFiles/rebuild_cache.dir
